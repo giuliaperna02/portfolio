@@ -50,7 +50,7 @@ export const Skills = () => {
     <section id="skills" className="py-20">
       <RevealOnScroll>
         <div className="max-w-5xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-12 text-center bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent">
+          <h2 className="text-3xl font-bold mb-12 text-center text-pink-400">
             Skills
           </h2>
 
