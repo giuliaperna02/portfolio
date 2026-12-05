@@ -3,12 +3,16 @@ import { CV_URL } from "../../constants";
 
 export const Home = () => {
   return (
+    // min-h-svh: the height of the screen with the phone browser's address bar
+    // showing, so the content is centred in what is actually visible (min-h-screen
+    // also counts the area under the bar and pushes it down). It does not change
+    // while scrolling, so nothing jumps. pt-16 keeps clear of the fixed menu bar.
     <section
       id="home"
-      className="min-h-screen pt-16 flex items-center justify-center relative"
+      className="min-h-svh pt-16 flex items-center justify-center relative"
     >
       <RevealOnScroll>
-        <div className="text-center z-10 px-4">
+        <div className="text-center z-10 px-4 py-8">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-pink-400 leading-tight">
             Giulia Perna
           </h1>
