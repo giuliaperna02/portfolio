@@ -13,7 +13,7 @@ export const Home = () => {
             Giulia Perna
           </h1>
 
-          <p className="text-gray-100 text-lg mb-8 max-w-xl mx-auto">
+          <p className="text-gray-100 text-base mb-8 max-w-xl mx-auto">
             I am a curator with a bilingual Master&apos;s degree in Arts, Museology and Curatorship from the University of Bologna. Art is what excites me most, and I love the challenge of turning artworks and stories into experiences that engage and inspire audiences.
             My goal is to join a team where I can grow, contribute and{" "}
             <span className="text-pink-400 font-semibold">turn this passion into my career</span>.{" "}
