@@ -65,7 +65,7 @@ const experiences = [
     date: "2025 – 2026",
     details: (
       <p>
-        Exhibition <em>Saul Leiter. Una finestra punteggiata di gocce di pioggia</em>. Production assistant, management and organization, ticketing, group leader within the exhibition route, translator of multimedia content, social media communication and collaboration with other Vertigo Syndrome exhibitions. Final thesis based on work experience with the Company.
+        Exhibition <em>Saul Leiter. Una finestra punteggiata di gocce di pioggia</em>. Production assistant, ticketing, group leader within the exhibition route, translator of multimedia content and social media communication.
       </p>
     ),
   },
@@ -199,7 +199,7 @@ export const About = () => {
                       )}
                       <h4 className="font-bold text-gray-100">{title}</h4>
                       <p className="text-sm text-gray-500 mb-2">{place}</p>
-                      <div className="text-sm text-gray-400 leading-relaxed">
+                      <div className="text-sm text-gray-400 leading-relaxed md:text-justify">
                         {details}
                       </div>
                     </div>

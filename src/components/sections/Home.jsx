@@ -5,12 +5,12 @@ export const Home = () => {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center justify-center relative"
+      className="min-h-screen pt-16 flex items-center justify-center relative"
     >
       <RevealOnScroll>
         <div className="text-center z-10 px-4">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-pink-400 leading-tight">
-            Hi, I&apos;m Giulia Perna
+            Giulia Perna
           </h1>
 
           <p className="text-gray-100 text-lg mb-8 max-w-xl mx-auto">
