@@ -1,100 +1,45 @@
-# Personal Portfolio
+# Giulia Perna – Portfolio
 
-This repository contains a beautiful, responsive personal portfolio built using **React**, **Vite**, and **TailwindCSS**. The project showcases modern web development techniques including smooth animations, responsive layouts, and interactive UI components.
+Personal portfolio of Giulia Perna, exhibitions curator.
+Live at **https://giuliaperna02.github.io/portfolio/**
 
-### Want to watch this?
-[![Check this out](https://img.youtube.com/vi/LGdPMf-SgBA/maxresdefault.jpg)](https://youtu.be/LGdPMf-SgBA)
+Built with React, Vite and Tailwind CSS. It is a single page; the menu links jump to each section.
 
+## Run it locally
 
-## Features
-
-- **Modern Design:** Clean, SaaS-inspired design with a glass-effect navbar and sleek animations.
-- **Responsive Layout:** Fully responsive across desktop, tablet, and mobile devices.
-- **Interactive Components:** Animated sections and a mobile-friendly hamburger menu with smooth transitions.
-- **Optimized Performance:** Fast development build using Vite with TailwindCSS for efficient styling.
-
-## Technologies
-
-- **React:** Component-based UI library.
-- **Vite:** Fast and lean development build tool.
-- **TailwindCSS:** Utility-first CSS framework.
-- **JavaScript (ES6+):** Modern JavaScript features and best practices.
-
-## Installation
-
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/your-username/your-portfolio.git
-   cd your-portfolio
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server:**
-
-   ```bash
-   npm run dev
-   ```
-
-   The application should now be running at [http://localhost:5173](http://localhost:5173).
-
-## Build
-
-To create a production build, run:
+Requires Node.js 18 or newer.
 
 ```bash
-npm run build
+npm install
+npm run dev        # live preview at http://localhost:5173/portfolio/
 ```
 
-Then, you can preview the production build with:
+## Publish
 
 ```bash
-npm run preview
+npm run deploy     # builds the site and pushes it to the gh-pages branch
 ```
 
-## Folder Structure
+GitHub Pages serves the `gh-pages` branch. Changes appear online within a few minutes.
 
-```
-your-portfolio/
-├── public/
-│   └── index.html
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── MobileMenu.jsx
-│   │   ├── LoadingScreen.jsx
-│   │   └── sections/
-│   │       ├── Home.jsx
-│   │       ├── About.jsx
-│   │       ├── Projects.jsx
-│   │       └── Contact.jsx
-│   ├── index.css          # Tailwind base styles and global styles
-│   ├── App.jsx
-│   └── main.jsx
-├── package.json
-├── vite.config.js
-└── README.md
-```
+## Where to edit the content
 
-## Customization
+| What | File |
+|---|---|
+| Intro text and buttons | `src/components/sections/Home.jsx` |
+| Education and experiences | `src/components/sections/About.jsx` |
+| Skills | `src/components/sections/Skills.jsx` |
+| Curatorial projects | `src/components/sections/Projects.jsx` |
+| Conferences & seminars | `src/components/sections/Conferences.jsx` |
+| Gallery photos and captions | `src/components/sections/Gallery.jsx` (photos in `src/assets/`) |
+| Contact details | `src/components/sections/Contact.jsx` |
+| Menu links | `src/navLinks.js` |
+| CV (Download CV button) | replace `public/Giulia_Perna_CV.pdf`, keeping the same name |
+| Page title and link preview | `index.html`, preview image `public/og-image.jpg` |
 
-- **Tailwind CSS:** Modify the `index.css` file or add custom classes to further tweak the design.
-- **Components:** Edit individual components in the `src/components/` folder to update content or styling.
-- **Sections:** Update content in the `src/components/sections/` directory to showcase your personal projects, about info, and contact details.
+Most content is a plain list at the top of each file, so editing the text there is enough.
 
-## Contributing
+## Notes
 
-Contributions are welcome! Please open an issue or submit a pull request with improvements.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-Happy coding and enjoy building your professional portfolio!
+- `Documents/portfolio-update-2026-12/` holds private working files (thesis draft, original photos) and is excluded from git.
+- Run `npm run lint` before publishing to catch mistakes.

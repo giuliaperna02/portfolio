@@ -1,6 +1,4 @@
-import { useState } from "react";
-// import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import "./App.css";
+import { useCallback, useState } from "react";
 
 import { LoadingScreen } from "./components/LoadingScreen";
 import { Navbar } from "./components/Navbar";
@@ -9,17 +7,19 @@ import { Home } from "./components/sections/Home";
 import { About } from "./components/sections/About";
 import { Skills } from "./components/sections/Skills";
 import { Projects } from "./components/sections/Projects";
+import { Conferences } from "./components/sections/Conferences";
 import { Gallery } from "./components/sections/Gallery";
-import "./index.css";
 import { Contact } from "./components/sections/Contact";
+import { Footer } from "./components/Footer";
 
 function App() {
   const [isLoaded, setIsLoaded] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const handleLoaded = useCallback(() => setIsLoaded(true), []);
 
   return (
     <>
-      {!isLoaded && <LoadingScreen onComplete={() => setIsLoaded(true)} />}{" "}
+      {!isLoaded && <LoadingScreen onComplete={handleLoaded} />}
       <div
         className={`min-h-screen transition-opacity duration-700 ${
           isLoaded ? "opacity-100" : "opacity-0"
@@ -31,8 +31,10 @@ function App() {
         <About />
         <Skills />
         <Projects />
+        <Conferences />
         <Gallery />
         <Contact />
+        <Footer />
       </div>
     </>
   );

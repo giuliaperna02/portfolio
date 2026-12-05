@@ -1,122 +1,215 @@
 import { RevealOnScroll } from "../RevealOnScroll";
 
+const linkClass = "text-pink-400 hover:text-pink-300 underline underline-offset-4";
+
+const education = [
+  {
+    degree: "Master's Degree",
+    field: "Arts, Museology & Curatorship",
+    school: "University of Bologna, Italy",
+    date: "2024 – 2026",
+    note: "Final grade: 110/110 cum laude",
+  },
+  {
+    degree: "Bachelor's Degree",
+    field: "Cultural Heritage",
+    school: "University of Bologna – Ravenna",
+    date: "2021 – 2024",
+    note: "Final grade: 106/110",
+  },
+  {
+    degree: "Technical High School Diploma",
+    field: "Tourism",
+    school: "ITC Manfredi-Tanari, Bologna",
+    date: "2016 – 2021",
+    note: "Final grade: 100/100",
+  },
+];
+
+const experiences = [
+  {
+    title: (
+      <>
+        <em>Un Capolavoro di Giornata. Dall&apos;alba al tramonto nell&apos;Ottocento</em> by Vertigo Syndrome S.r.l.
+      </>
+    ),
+    place: "Palazzo Pallavicini, Bologna, Via San Felice",
+    date: "2026",
+    details: (
+      <p>
+        Exhibition produced by Vertigo Syndrome and curated by Francesca Senigaglia. Production assistant, work in ticket office and bookshop, guard room and group leader within the exhibition route, translator of multimedia content, social media communication and collaboration with other Vertigo Syndrome exhibitions.
+      </p>
+    ),
+  },
+  {
+    title: "Curator of Federico Corli's solo exhibition",
+    place: "Ferrara, via Bersaglieri del Po, 25",
+    date: "2026",
+    details: (
+      <p>
+        Installation, management of contacts with the area and exhibition of the works of the Ferrarese artist Federico Corli. Exhibition with the patronage of the municipality of the city of Ferrara.{" "}
+        <a
+          href="https://www.estense.com/2026/1206244/federico-corli-torna-al-dosso-dossi-con-imago-la-sua-prima-personale/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={linkClass}
+        >
+          Read the article on Estense.com
+        </a>
+      </p>
+    ),
+  },
+  {
+    title: "Curricular Internship with Final Thesis at Vertigo Srl",
+    place: "Palazzo Pallavicini, Bologna, Via San Felice",
+    date: "2025 – 2026",
+    details: (
+      <p>
+        Exhibition <em>Saul Leiter. Una finestra punteggiata di gocce di pioggia</em>. Production assistant, management and organization, ticketing, group leader within the exhibition route, translator of multimedia content, social media communication and collaboration with other Vertigo Syndrome exhibitions. Final thesis based on work experience with the Company.
+      </p>
+    ),
+  },
+  {
+    title: "Curator at the Museo Battaglia del Montello",
+    place: "Museo della Battaglia del Montello, Nervesa della Battaglia (TV)",
+    date: "2024 – 2026",
+    details: (
+      <p>
+        Cataloguing and inventorying artifacts from the Battle of Montello. Setting up of the museum&apos;s permanent collection and communication with regional authorities.{" "}
+        <a
+          href="https://www.battagliadelsolstizio.it/museo-battaglia-del-montello/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={linkClass}
+        >
+          Visit the museum&apos;s page
+        </a>
+      </p>
+    ),
+  },
+  {
+    title: "Participated in Mark Lewis's new art video performance",
+    place: "Bologna",
+    date: "Sep 2026",
+    details: (
+      <p>
+        Took part in a new video work by the artist Mark Lewis (26 September 2026), presented as part of Art City Bologna 2027.
+      </p>
+    ),
+  },
+  {
+    title: "Food & Beverage Attendant at Music Events",
+    place: "Unipol Arena, Casalecchio di Reno (BO)",
+    date: "2022 – 2026",
+    details: (
+      <p>Provided food and beverage service during large-scale music events.</p>
+    ),
+  },
+  {
+    title: "Internship – Museo degli Alpini",
+    place: "Conegliano (TV)",
+    date: "2024",
+    details: (
+      <p>
+        Catalogued WWI and WWII historical artifacts, drafted curatorial notes and designed exhibition concepts.{" "}
+        <a
+          href="https://www.qdpnews.it/comuni/conegliano/da-bologna-alla-marca-per-il-tirocinio-universitario-giulia-racconta-la-sua-avventura-al-museo-degli-alpini/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={linkClass}
+        >
+          Read the interview on Qdp News
+        </a>
+      </p>
+    ),
+  },
+  {
+    title: "Language Internship – Babel Language Projects",
+    place: "Bournemouth, UK",
+    date: "2019",
+    details: (
+      <p>Strengthened English communication through immersive language labs.</p>
+    ),
+  },
+  {
+    title: "Office Internship – UniSalute",
+    place: "Bologna",
+    date: "2019",
+    details: (
+      <p>Supported customer service and document archiving during a school work-experience programme.</p>
+    ),
+  },
+];
+
 export const About = () => {
   return (
-    <section
-      id="about"
-      className="min-h-screen flex items-center justify-center py-20"
-    >
-      <RevealOnScroll>
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-8 emoji-title text-center bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent">
-            🧑‍🎨 About Me
+    <section id="about" className="py-20">
+      <div className="max-w-5xl mx-auto px-4">
+        <RevealOnScroll>
+          <h2 className="text-3xl font-bold mb-12 text-center bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent">
+            About Me
           </h2>
 
-          {/* Education & Experience */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-
-            {/* Education */}
-            <div className="p-6 rounded-xl border-white/10 border hover:-translate-y-1 transition-all">
-              <h3 className="text-xl font-bold mb-4">🎓 Education</h3>
-              <ul className="list-disc list-inside text-gray-300 space-y-2">
-                <li>
-                  <strong>MA in Arts, Museology & Curatorship</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">University of Bologna, Italy</span>
-                  <br />
-                  <span className="text-sm text-gray-400">Ongoing</span>
-                </li>
-                <li>
-                  <strong>BA in Cultural Heritage</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">University of Bologna – Ravenna</span>
-                  <br />
-                  <span className="text-sm text-gray-400">2021 – 2024</span>
-                </li>
-                <li>
-                  <strong>Technical Diploma in Tourism</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">ITC Manfredi-Tanari, Bologna</span>
-                  <br />
-                  <span className="text-sm text-gray-400">2016 – 2021</span>
-                </li>
-              </ul>
-            </div>
-
-            {/* Work & Projects */}
-            <div className="p-6 rounded-xl border-white/10 border hover:-translate-y-1 transition-all">
-              <h3 className="text-xl font-bold mb-4">🧾 Experiences</h3>
-              <ul className="list-disc list-inside text-gray-300 space-y-2">
-                
-                <li>
-                  <strong>Curator at the historical museum</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">Museo della Battaglia del Montello, Nervesa della Battaglia (TV), Ongoing</span>
-                  <div className="mt-2 pl-4 border-l-2 border-pink-500">
-                    <p className="text-sm text-gray-400">
-                      Museum exhibition of artifacts from the Battle of Montello and creation of special display cases.
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <strong>Food & Beverage Attendant at Music Events</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">Unipol Arena, Casalecchio di Reno (BO)</span>
-                  <div className="mt-2 pl-4 border-l-2 border-pink-500">
-                    <p className="text-sm text-gray-400">
-                      Provided food and beverage service during large-scale music events.
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <strong>Internship – Museo degli Alpini</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">Conegliano (TV), 2024</span>
-                  <div className="mt-2 pl-4 border-l-2 border-pink-500">
-                    <ul className="list-disc list-inside text-sm text-gray-400 space-y-1">
-                      <li>Catalogued WWI and WWII historical artifacts.</li>
-                      <li>Drafted curatorial notes and designed exhibition concepts.</li>
-                      <li>
-                        Interviewed and featured on{" "}
-                        <a
-                          href="https://www.qdpnews.it/comuni/conegliano/da-bologna-alla-marca-per-il-tirocinio-universitario-giulia-racconta-la-sua-avventura-al-museo-degli-alpini/?fbclid=IwZXh0bgNhZW0CMTEAAR3v0Kuue33DYe2_8wFv3W60OUnIrwtveFSvSrygRPlXLzXDSHUXz9mfNSo_aem_-z0Nq3KRvfGZ4q-DbmgXAQ"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-pink-400 hover:text-pink-300 underline underline-offset-4"
-                        >
-                          Qdp News
-                        </a>
-                        .
-                      </li>
-                    </ul>
-                  </div>
-                </li>
-                <li>
-                  <strong>Language Internship – Babel Language Projects</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">Bournemouth, UK – 2019</span>
-                  <div className="mt-2 pl-4 border-l-2 border-pink-500">
-                    <p className="text-sm text-gray-400">
-                      Strengthened English communication through immersive language labs.
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <strong>Office Internship – UniSalute</strong>
-                  <br />
-                  <span className="text-sm text-gray-400">Bologna – 2019</span>
-                  <div className="mt-2 pl-4 border-l-2 border-pink-500">
-                    <p className="text-sm text-gray-400">
-                      Provided support in customer service and document archiving as part of a PCTO school program.
-                    </p>
-                  </div>
-                </li>
-              </ul>
-            </div>
+          {/* Education: short entries, laid out side by side */}
+          <h3 className="text-xl font-bold mb-6">🎓 Education</h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {education.map(({ degree, field, school, date, note }) => (
+              <div
+                key={degree}
+                className="h-full flex flex-col p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-pink-500/30 transition"
+              >
+                <span className="self-start mb-3 text-xs font-mono font-semibold text-pink-400 bg-pink-500/10 py-1 px-3 rounded-full">
+                  {date}
+                </span>
+                {/* Line 1: the qualification, line 2: the subject */}
+                <h4 className="font-bold text-gray-100">{degree}</h4>
+                <p className="text-gray-200">{field}</p>
+                {/* School and grade sit at the bottom so they line up across cards */}
+                <div className="mt-auto pt-4">
+                  <p className="text-sm text-gray-400">{school}</p>
+                  {note && <p className="text-sm text-pink-300 mt-1">{note}</p>}
+                </div>
+              </div>
+            ))}
           </div>
+        </RevealOnScroll>
 
-        </div>
-      </RevealOnScroll>
+        {/* Experiences: a vertical timeline, dates in their own column on wide screens */}
+        <h3 className="text-xl font-bold mt-16 mb-8">🧾 Experiences</h3>
+        <ol>
+          {experiences.map(({ title, place, date, details }, index) => {
+            const isLast = index === experiences.length - 1;
+            return (
+              <li key={index}>
+                <RevealOnScroll>
+                  <div className="md:grid md:grid-cols-[8rem_1fr] md:gap-8">
+                    <div className="hidden md:block text-right pt-0.5 text-sm font-mono font-semibold text-pink-400">
+                      {date}
+                    </div>
+                    <div
+                      className={`relative pl-8 border-l border-white/15 ${
+                        isLast ? "pb-2" : "pb-10"
+                      }`}
+                    >
+                      <span className="absolute -left-[6px] top-1.5 w-[11px] h-[11px] rounded-full bg-pink-500 shadow-[0_0_10px_rgba(236,72,153,0.6)]" />
+                      {date && (
+                        <span className="md:hidden inline-block mb-2 text-xs font-mono font-semibold text-pink-400 bg-pink-500/10 py-1 px-3 rounded-full">
+                          {date}
+                        </span>
+                      )}
+                      <h4 className="font-bold text-gray-100">{title}</h4>
+                      <p className="text-sm text-gray-500 mb-2">{place}</p>
+                      <div className="text-sm text-gray-400 leading-relaxed">
+                        {details}
+                      </div>
+                    </div>
+                  </div>
+                </RevealOnScroll>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
     </section>
   );
 };

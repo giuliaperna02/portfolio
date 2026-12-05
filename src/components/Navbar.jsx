@@ -1,11 +1,14 @@
 import { useEffect } from "react";
+import { NAV_LINKS } from "../navLinks";
 
 export const Navbar = ({ menuOpen, setMenuOpen }) => {
+  // Stop the page from scrolling behind the open mobile menu
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
   }, [menuOpen]);
+
   return (
-    <nav className="fixed top-0 w-full z-40 bg-[rgba(10, 10, 10, 0.8)] backdrop-blur-lg border-b border-white/10 shadow-lg">
+    <nav className="fixed top-0 w-full z-40 bg-[rgba(10,10,10,0.8)] backdrop-blur-lg border-b border-white/10 shadow-lg">
       <div className="max-w-5xl mx-auto px-4">
         <div className="flex justify-between items-center h-16">
           <a
@@ -15,55 +18,27 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
             Giulia&nbsp;Perna
             <span className="text-pink-400"> Exhibitions Curator</span>
           </a>
-          <div
-            className="w-7 h-5 relative cursor-pointer z-40 md:hidden"
+
+          <button
+            type="button"
+            className="text-2xl leading-none text-white cursor-pointer z-40 lg:hidden"
             onClick={() => setMenuOpen((prev) => !prev)}
+            aria-label="Open menu"
+            aria-expanded={menuOpen}
           >
             &#9776;
-          </div>
+          </button>
 
-          <div className="hidden md:flex items-center space-x-8">
-            <a
-              href="#home"
-              className="text-gray-300 hove:text-white transition-colors"
-            >
-              {" "}
-              Home
-            </a>
-            <a
-              href="#about"
-              className="text-gray-300 hove:text-white transition-colors"
-            >
-              {" "}
-              About{" "}
-            </a>
-            <a
-              href="#skills"
-              className="text-gray-300 hover:text-white transition-colors"
-            >
-              Skills
-            </a>
-            <a
-              href="#projects"
-              className="text-gray-300 hove:text-white transition-colors"
-            >
-              {" "}
-              Projects{" "}
-            </a>
-            <a
-              href="#gallery"
-              className="text-gray-300 hove:text-white transition-colors"
-            >
-              {" "}
-              Gallery{" "}
-            </a>
-            <a
-              href="#contact"
-              className="text-gray-300 hove:text-white transition-colors"
-            >
-              {" "}
-              Contact{" "}
-            </a>
+          <div className="hidden lg:flex items-center space-x-6">
+            {NAV_LINKS.map(({ href, label }) => (
+              <a
+                key={href}
+                href={href}
+                className="text-gray-300 hover:text-white transition-colors"
+              >
+                {label}
+              </a>
+            ))}
           </div>
         </div>
       </div>

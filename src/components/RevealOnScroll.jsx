@@ -1,13 +1,14 @@
 import { useEffect, useRef } from "react";
 
-export const RevealOnScroll = ({ children }) => {
+export const RevealOnScroll = ({ children, className = "" }) => {
   const ref = useRef(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          ref.current.classList.add("visible");
+          entry.target.classList.add("visible");
+          observer.disconnect();
         }
       },
       { threshold: 0.2, rootMargin: "0px 0px -50px 0px" }
@@ -16,10 +17,10 @@ export const RevealOnScroll = ({ children }) => {
     if (ref.current) observer.observe(ref.current);
 
     return () => observer.disconnect();
-  });
+  }, []);
 
   return (
-    <div ref={ref} className="reveal">
+    <div ref={ref} className={`reveal ${className}`}>
       {children}
     </div>
   );

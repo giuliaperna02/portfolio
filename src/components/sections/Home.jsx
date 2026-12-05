@@ -1,4 +1,5 @@
 import { RevealOnScroll } from "../RevealOnScroll";
+import { CV_URL } from "../../constants";
 
 export const Home = () => {
   return (
@@ -9,49 +10,29 @@ export const Home = () => {
       <RevealOnScroll>
         <div className="text-center z-10 px-4">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent leading-tight">
-            Hello, I'm Giulia Perna
+            Hello, I&apos;m Giulia Perna
           </h1>
 
-          <p className="text-gray-400 text-lg mb-8 max-w-xl mx-auto">
-            I am a Master's student at the University of Bologna, enrolled in the bilingual programme in Arts, Museology and Curatorship, and I currently work as a curator at the Museo della Battaglia del Solstizio in Nervesa della Battaglia (TV). I am now seeking a professional opportunity that will allow me to turn my greatest passion into a career: curatorship.
+          <p className="text-gray-100 text-lg mb-8 max-w-xl mx-auto">
+            I am a curator with a bilingual Master&apos;s degree in Arts, Museology and Curatorship from the University of Bologna. Art is what excites me most, and I love the challenge of turning artworks and stories into experiences that engage and inspire audiences.
+            My goal is to join a team where I can grow, contribute and{" "}
+            <span className="text-pink-400 font-semibold">turn this passion into my career</span>.{" "}
+            Take a look around my portfolio to discover my journey and the stories behind my work.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="#home"
-              className="bg-pink-500 text-white py-3 px-6 rounded font-medium transition hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(236,72,153,0.4)]"
-            >
-              Home
-            </a>
-            <a
               href="#about"
               className="bg-pink-500 text-white py-3 px-6 rounded font-medium transition hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(236,72,153,0.4)]"
             >
-              About
+              Discover my work
             </a>
             <a
-              href="#skills"
-              className="bg-pink-500 text-white py-3 px-6 rounded font-medium transition hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(236,72,153,0.4)]"
+              href={CV_URL}
+              download
+              className="border border-pink-500/60 text-pink-300 py-3 px-6 rounded font-medium transition hover:-translate-y-0.5 hover:bg-pink-500/10"
             >
-              Skills
-            </a>
-            <a
-              href="#projects"
-              className="bg-pink-500 text-white py-3 px-6 rounded font-medium transition hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(236,72,153,0.4)]"
-            >
-              Projects
-            </a>
-            <a
-              href="#gallery"
-              className="bg-pink-500 text-white py-3 px-6 rounded font-medium transition hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(236,72,153,0.4)]"
-            >
-              Gallery
-            </a>
-            <a
-              href="#contact"
-              className="bg-pink-500 text-white py-3 px-6 rounded font-medium transition hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(236,72,153,0.4)]"
-            >
-              Contact
+              Download CV
             </a>
           </div>
         </div>

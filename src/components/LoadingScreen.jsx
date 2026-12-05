@@ -6,6 +6,7 @@ export const LoadingScreen = ({ onComplete }) => {
 
   useEffect(() => {
     let index = 0;
+    let timeout;
     const interval = setInterval(() => {
       setText(fullText.substring(0, index));
       index++;
@@ -13,13 +14,14 @@ export const LoadingScreen = ({ onComplete }) => {
       if (index > fullText.length) {
         clearInterval(interval);
 
-        setTimeout(() => {
-          onComplete();
-        }, 1000);
+        timeout = setTimeout(onComplete, 700);
       }
-    }, 100);
+    }, 80);
 
-    return () => clearInterval(interval);
+    return () => {
+      clearInterval(interval);
+      clearTimeout(timeout);
+    };
   }, [onComplete]);
 
   return (
@@ -29,7 +31,7 @@ export const LoadingScreen = ({ onComplete }) => {
       </div>
   
       <div className="w-[70%] max-w-[300px] h-[2px] bg-gray-800 rounded relative overflow-hidden">
-        <div className="w-[40%] h-full bg-blue-500 shadow-[0_0_15px_#3b82f6] animate-loading-bar"></div>
+        <div className="w-[40%] h-full bg-pink-500 shadow-[0_0_15px_#ec4899] animate-loading-bar"></div>
       </div>
     </div>
   );  

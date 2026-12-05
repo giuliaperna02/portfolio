@@ -24,3 +24,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private working files from Giulia (thesis draft, original photos, change list), not for the public repo
+Documents/portfolio-update-2026-12/
