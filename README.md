@@ -27,8 +27,7 @@ GitHub Pages serves the `gh-pages` branch. Changes appear online within a few mi
 | What | File |
 |---|---|
 | Intro text and buttons | `src/components/sections/Home.jsx` |
-| Education and experiences | `src/components/sections/About.jsx` |
-| Skills | `src/components/sections/Skills.jsx` |
+| Education, experiences and languages | `src/components/sections/About.jsx` |
 | Curatorial projects | `src/components/sections/Projects.jsx` |
 | Conferences & seminars | `src/components/sections/Conferences.jsx` |
 | Gallery photos and captions | `src/components/sections/Gallery.jsx` (photos in `src/assets/`) |

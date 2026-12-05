@@ -141,6 +141,13 @@ const experiences = [
   },
 ];
 
+const languages = [
+  { name: "Italian", level: "Native" },
+  { name: "French", level: "Advanced" },
+  { name: "English", level: "Advanced" },
+  { name: "Spanish", level: "Intermediate" },
+];
+
 export const About = () => {
   return (
     <section id="about" className="py-20">
@@ -209,6 +216,22 @@ export const About = () => {
             );
           })}
         </ol>
+
+        {/* Languages: four short cards, same style as Education */}
+        <RevealOnScroll>
+          <h3 className="text-xl font-bold mt-16 mb-6">🌍 Languages</h3>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {languages.map(({ name, level }) => (
+              <div
+                key={name}
+                className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-pink-500/30 transition"
+              >
+                <h4 className="font-bold text-gray-100">{name}</h4>
+                <p className="text-sm text-pink-300 mt-1">{level}</p>
+              </div>
+            ))}
+          </div>
+        </RevealOnScroll>
       </div>
     </section>
   );
