@@ -35,7 +35,7 @@ const experiences = [
       </>
     ),
     place: "Palazzo Pallavicini, Bologna, Via San Felice",
-    date: "2026",
+    date: "Oct 2026 – Jan 2027",
     details: (
       <p>
         Exhibition produced by Vertigo Syndrome and curated by Francesca Senigaglia. Production assistant, work in ticket office and bookshop, guard room and group leader within the exhibition route, translator of multimedia content, social media communication and collaboration with other Vertigo Syndrome exhibitions.
@@ -45,7 +45,7 @@ const experiences = [
   {
     title: "Curator of Federico Corli's solo exhibition",
     place: "Ferrara, via Bersaglieri del Po, 25",
-    date: "2026",
+    date: "Sep 2026",
     details: (
       <p>
         Installation, management of contacts with the area and exhibition of the works of the Ferrarese artist Federico Corli. Exhibition with the patronage of the municipality of the city of Ferrara.{" "}
@@ -63,7 +63,7 @@ const experiences = [
   {
     title: "Curricular Internship with Final Thesis at Vertigo Srl",
     place: "Palazzo Pallavicini, Bologna, Via San Felice",
-    date: "2025 – 2026",
+    date: "Jan – Jul 2026",
     details: (
       <p>
         Exhibition <em>Saul Leiter. Una finestra punteggiata di gocce di pioggia</em>. Production assistant, ticketing, group leader within the exhibition route, translator of multimedia content and social media communication.{" "}
@@ -76,7 +76,7 @@ const experiences = [
   {
     title: "Curator at the Museo Battaglia del Montello",
     place: "Museo della Battaglia del Montello, Nervesa della Battaglia (TV)",
-    date: "2024 – 2026",
+    date: "Oct 2024 – Sep 2026",
     details: (
       <p>
         Cataloguing and inventorying artifacts from the Battle of Montello. Setting up of the museum&apos;s permanent collection and communication with regional authorities.{" "}
@@ -112,7 +112,7 @@ const experiences = [
   {
     title: "Internship – Museo degli Alpini",
     place: "Conegliano (TV)",
-    date: "2024",
+    date: "Feb – Mar 2024",
     details: (
       <p>
         Catalogued WWI and WWII historical artifacts, drafted curatorial notes and designed exhibition concepts.{" "}
@@ -130,7 +130,7 @@ const experiences = [
   {
     title: "Language Internship – Babel Language Projects",
     place: "Bournemouth, UK",
-    date: "2019",
+    date: "Nov 2019",
     details: (
       <p>Strengthened English communication through immersive language labs.</p>
     ),
@@ -138,7 +138,7 @@ const experiences = [
   {
     title: "Office Internship – UniSalute",
     place: "Bologna",
-    date: "2019",
+    date: "Jul 2019",
     details: (
       <p>Supported customer service and document archiving during a school work-experience programme.</p>
     ),
@@ -209,8 +209,8 @@ export const About = () => {
             return (
               <li key={index}>
                 <RevealOnScroll>
-                  <div className="md:grid md:grid-cols-[8rem_1fr] md:gap-8">
-                    <div className="hidden md:block text-right pt-0.5 text-sm font-mono font-semibold text-pink-400">
+                  <div className="md:grid md:grid-cols-[10.5rem_1fr] md:gap-8">
+                    <div className="hidden md:block text-right whitespace-nowrap pt-0.5 text-sm font-mono font-semibold text-pink-400">
                       {date}
                     </div>
                     <div
