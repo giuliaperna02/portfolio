@@ -34,6 +34,7 @@ GitHub Pages serves the `gh-pages` branch. Changes appear online within a few mi
 | Contact details | `src/components/sections/Contact.jsx` |
 | Menu links | `src/navLinks.js` |
 | CV (Download CV button) | replace `public/Giulia_Perna_CV.pdf`, keeping the same name |
+| Thesis (link in the Vertigo internship) | replace `public/Giulia_Perna_Thesis.pdf`, keeping the same name |
 | Page title and link preview | `index.html`, preview image `public/og-image.jpg` |
 
 Most content is a plain list at the top of each file, so editing the text there is enough.

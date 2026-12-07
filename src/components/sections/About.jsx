@@ -1,4 +1,5 @@
 import { RevealOnScroll } from "../RevealOnScroll";
+import { THESIS_URL } from "../../constants";
 
 const linkClass = "text-pink-400 hover:text-pink-300 underline underline-offset-4";
 
@@ -65,7 +66,10 @@ const experiences = [
     date: "2025 – 2026",
     details: (
       <p>
-        Exhibition <em>Saul Leiter. Una finestra punteggiata di gocce di pioggia</em>. Production assistant, ticketing, group leader within the exhibition route, translator of multimedia content and social media communication.
+        Exhibition <em>Saul Leiter. Una finestra punteggiata di gocce di pioggia</em>. Production assistant, ticketing, group leader within the exhibition route, translator of multimedia content and social media communication.{" "}
+        <a href={THESIS_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
+          Read the thesis (PDF)
+        </a>
       </p>
     ),
   },
