@@ -1,19 +1,20 @@
 import { useEffect, useState } from "react";
 
+const fullText = "<Art needs eyes/>";
+
 export const LoadingScreen = ({ onComplete }) => {
   const [text, setText] = useState("");
-  const fullText = "<Art needs eyes/>";
 
+  // Type one character every 80 ms, then hold the full text for 700 ms
   useEffect(() => {
-    let index = 0;
+    let length = 0;
     let timeout;
     const interval = setInterval(() => {
-      setText(fullText.substring(0, index));
-      index++;
+      length++;
+      setText(fullText.slice(0, length));
 
-      if (index > fullText.length) {
+      if (length === fullText.length) {
         clearInterval(interval);
-
         timeout = setTimeout(onComplete, 700);
       }
     }, 80);
@@ -29,10 +30,10 @@ export const LoadingScreen = ({ onComplete }) => {
       <div className="mb-4 text-2xl sm:text-3xl md:text-4xl font-mono font-bold text-center break-words max-w-[90%]">
         {text} <span className="animate-blink ml-1"> | </span>
       </div>
-  
+
       <div className="w-[70%] max-w-[300px] h-[2px] bg-gray-800 rounded relative overflow-hidden">
-        <div className="w-[40%] h-full bg-pink-500 shadow-[0_0_15px_#ec4899] animate-loading-bar"></div>
+        <div className="w-[40%] h-full bg-pink-500 shadow-[0_0_15px_#ec4899] animate-loading-bar" />
       </div>
     </div>
-  );  
+  );
 };
