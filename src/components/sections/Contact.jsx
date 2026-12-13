@@ -29,8 +29,9 @@ export const Contact = () => {
             Contact
           </h2>
 
-          {/* Each contact is a card; the whole card is clickable */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
+          {/* Each contact is a card, and the whole card is clickable: one column on
+              phones and tablets, the three in one row on wide screens */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 max-w-md lg:max-w-4xl mx-auto">
             {contacts.map(({ label, value, href, external }) => (
               <a
                 key={label}
