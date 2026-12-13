@@ -7,11 +7,6 @@ const contacts = [
     href: "mailto:pernagiulia02@gmail.com",
   },
   {
-    label: "Phone",
-    value: "+39 3775350315",
-    href: "tel:+393775350315",
-  },
-  {
     label: "LinkedIn",
     value: "linkedin.com/in/giulia-perna",
     href: "https://www.linkedin.com/in/giulia-perna-578a25335",
